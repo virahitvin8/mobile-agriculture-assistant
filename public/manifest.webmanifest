@@ -1,0 +1,22 @@
+{
+  "name": "Krishti - Agriculture Assistant",
+  "short_name": "Krishti",
+  "description": "AI-powered satellite agriculture assistant. Real-time crop health, water stress, weather insights, and AI recommendations from Sentinel-2 data.",
+  "start_url": "/",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#F5F0E8",
+  "theme_color": "#F5F0E8",
+  "categories": ["agriculture", "productivity", "weather"],
+  "lang": "en",
+  "icons": [
+    {
+      "src": "/favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ],
+  "screenshots": [],
+  "prefer_related_applications": false
+}
