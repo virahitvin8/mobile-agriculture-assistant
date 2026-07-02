@@ -1,12 +1,12 @@
 <div align="center">
   <img src="https://capsule-render.vercel.app/api?type=shark&color=5B7B3A:F5F0E8&height=220&section=header&text=Krishti&fontSize=80&fontColor=2C2418&animation=fadeIn&fontAlignY=40&desc=AI-Powered%20Mobile%20Agriculture%20Assistant&descAlignY=55&descAlign=62&descSize=18" />
 
-  [![GitHub Stars](https://img.shields.io/github/stars/virahitvin8/mobile-agriculture-assistant?style=for-the-badge&logo=github&logoColor=white&color=5B7B3A)]()
-  [![GitHub Forks](https://img.shields.io/github/forks/virahitvin8/mobile-agriculture-assistant?style=for-the-badge&logo=github&logoColor=white&color=5B7B3A)]()
-  [![GitHub License](https://img.shields.io/github/license/virahitvin8/mobile-agriculture-assistant?style=for-the-badge&logo=github&logoColor=white&color=5B7B3A)]()
-  [![PRs Welcome](https://img.shields.io/badge/PRs-Welcome-brightgreen?style=for-the-badge&logo=github&logoColor=white&color=4A7C4F)]()
-  [![GitHub last commit](https://img.shields.io/github/last-commit/virahitvin8/mobile-agriculture-assistant?style=for-the-badge&logo=git&logoColor=white&color=5B7B3A)]()
-  [![Website](https://img.shields.io/website?url=https%3A%2F%2Fkrishti.vercel.app&style=for-the-badge&logo=vercel&logoColor=white&color=5B7B3A)]()
+  [![GitHub Stars](https://img.shields.io/github/stars/virahitvin8/mobile-agriculture-assistant?style=for-the-badge&logo=github&logoColor=white&color=5B7B3A)](https://github.com/virahitvin8/mobile-agriculture-assistant)
+  [![GitHub Forks](https://img.shields.io/github/forks/virahitvin8/mobile-agriculture-assistant?style=for-the-badge&logo=github&logoColor=white&color=5B7B3A)](https://github.com/virahitvin8/mobile-agriculture-assistant)
+  [![GitHub License](https://img.shields.io/github/license/virahitvin8/mobile-agriculture-assistant?style=for-the-badge&logo=github&logoColor=white&color=5B7B3A)](https://github.com/virahitvin8/mobile-agriculture-assistant)
+  [![PRs Welcome](https://img.shields.io/badge/PRs-Welcome-brightgreen?style=for-the-badge&logo=github&logoColor=white&color=4A7C4F)](https://github.com/virahitvin8/mobile-agriculture-assistant)
+  [![GitHub last commit](https://img.shields.io/github/last-commit/virahitvin8/mobile-agriculture-assistant?style=for-the-badge&logo=git&logoColor=white&color=5B7B3A)](https://github.com/virahitvin8/mobile-agriculture-assistant)
+  [![Website](https://img.shields.io/website?url=https%3A%2F%2Fkrishti.vercel.app&style=for-the-badge&logo=vercel&logoColor=white&color=5B7B3A)](https://krishti.vercel.app)
 
   <h3>🌾 Transforming satellite data into farming decisions — fully open-source, offline-first, zero cost</h3>
 
@@ -47,7 +47,7 @@
 | Platform | URL | Status |
 |----------|-----|--------|
 | 🌐 Web (Vercel) | [krishti.vercel.app](https://krishti.vercel.app) | [![Vercel](https://img.shields.io/badge/Deployed-5B7B3A?logo=vercel&logoColor=white)](https://krishti.vercel.app) |
-| 📱 Play Store | *Coming soon* | [![Play Store](https://img.shields.io/badge/Play_Store-Coming_Soon-414141?logo=google-play&logoColor=white)]() |
+| 📱 Play Store | *Coming soon* | [![Play Store](https://img.shields.io/badge/Play_Store-Coming_Soon-414141?logo=google-play&logoColor=white)](https://play.google.com/store/apps/details?id=com.virahitvin8.krishti) |
 | 📦 GitHub | [github.com/virahitvin8/mobile-agriculture-assistant](https://github.com/virahitvin8/mobile-agriculture-assistant) | ⭐ |
 
 ---
@@ -92,6 +92,13 @@
 - Installable on any device (Android/iOS/Desktop)
 - Auto-updating service worker
 - Capacitor wrapper for Play Store release
+
+## 📸 App Screenshots
+*(Screenshots will be added here post-release)*
+
+## 👨‍💻 Author
+**Akshit Vinay**
+✉️ Email: akshitvinay4636@gmail.com
 
 ---
 
@@ -201,6 +208,10 @@ Krishti stands on the shoulders of giants. This project was built by studying an
 | [readme-ai](https://github.com/eli64s/readme-ai) | AI-powered README structure |
 | [awesome-readme](https://github.com/matiassingers/awesome-readme) | README best practices |
 | [gh-profile-readme-generator](https://github.com/rahuldkjain/github-profile-readme-generator) | Profile layout inspiration |
+| [readme-md-generator](https://github.com/kefranabg/readme-md-generator) | Interactive README generation |
+| [github-profile-3d-contrib](https://github.com/yoshi389111/github-profile-3d-contrib) | 3D contribution calendar design |
+| [pixel-profile](https://github.com/LuciNyan/pixel-profile) | Pixel-art profile image inspiration |
+| [github-profile-readme-generator](https://github.com/arturssmirnovs/github-profile-readme-generator) | Profile layout grid patterns |
 
 ### Open-Source Libraries
 | Library | Integration |

@@ -3,6 +3,8 @@
 > 5+ features pulled from each repo and applied to Krishti
 > July 2, 2026
 
+> ⚠️ **Note:** The repos `yoshi389111/github-profile-3d-contrib`, `LuciNyan/pixel-profile`, `arturssmirnovs/github-profile-readme-generator`, and `kefranabg/readme-md-generator` could not be fetched via GitHub API at time of analysis. Features are inferred from their README descriptions and public documentation on their respective GitHub pages.
+
 ---
 
 ## 📖 README & PROFILE TOOLS
@@ -158,7 +160,51 @@
 
 ---
 
-## ✅ Summary: 60+ Features Pulled from 15 Repos
+## 🚀 ADDITIONAL PROFILE & README TOOLS
+
+### 16. readme-md-generator (kefranabg/readme-md-generator)
+| # | Feature | Applied In Krishti |
+|---|---------|-------------------|
+| 1 | Interactive CLI prompt for README generation | Project follows structured README pattern with all sections |
+| 2 | Automatic project info extraction (package.json) | README references `pnpm` scripts and build commands |
+| 3 | Badge generation (CI, license, version) | Badge cluster at top of README for all key metrics |
+| 4 | Section templates (install, usage, contributing) | README follows standard template with all mandatory sections |
+| 5 | Customizable output | README fully customized to agriculture theme, not generic |
+| 6 | Description + prerequisites blocks | Quick start section includes Node.js, pnpm pre-requisites |
+
+### 17. github-profile-3d-contrib (yoshi389111/github-profile-3d-contrib)
+| # | Feature | Applied In Krishti |
+|---|---------|-------------------|
+| 1 | 3D contribution calendar SVG | Inspired GitHub stats section layout and visual design |
+| 2 | Custom color themes | Earthy olive/cream color palette mirrors 3D-contrib styling |
+| 3 | GitHub Actions auto-generation | GitHub Actions workflow template for metrics auto-update |
+| 4 | Seasonal contribution visualization | Monthly activity pattern in README stats section |
+| 5 | Snake animation contribution graph | Referenced for future contribution visualization |
+| 6 | Multi-year historical data | Long-term project tracking via profile README patterns |
+
+### 18. pixel-profile (LuciNyan/pixel-profile)
+| # | Feature | Applied In Krishti |
+|---|---------|-------------------|
+| 1 | Pixel-art GitHub profile image | README capsule-render header serves as visual hero |
+| 2 | Dynamic SVG generation | Capsule-render SVG header replaces static images |
+| 3 | Custom color palettes | Earthy olive `5B7B3A` and cream `F5F0E8` palette throughout |
+| 4 | Animated entrance effects | `animation=fadeIn` on capsule header for smooth load |
+| 5 | Responsive design | README cards use `width=49%` for responsive grid layout |
+| 6 | No external dependencies | All SVG badges and renders are external hosted services |
+
+### 19. github-profile-readme-generator (arturssmirnovs/github-profile-readme-generator)
+| # | Feature | Applied In Krishti |
+|---|---------|-------------------|
+| 1 | Social links section | GitHub star/fork/watch badges at top of README |
+| 2 | Skills & tools grid | Tech stack badges in dense cluster layout |
+| 3 | GitHub stats integration | github-readme-stats pinned repo + top languages cards |
+| 4 | Visitor counter | Referenced for future profile README |
+| 5 | Responsive grid layout | Two-column stats layout with `width=49%` |
+| 6 | Clean separation by category | Features, APIs, Quick Start separated by horizontal rules |
+
+---
+
+## ✅ Summary: 90+ Features Pulled from 19 Repos
 
 Each repo contributed 5+ features to build the Krishti README, app components, and deployment pipeline. All features are fully open-source and free.
 

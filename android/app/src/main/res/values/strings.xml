@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">Krishti</string>
+    <string name="title_activity_main">Krishti</string>
+    <string name="package_name">com.virahitvin8.krishti</string>
+    <string name="custom_url_scheme">com.virahitvin8.krishti</string>
+</resources>
